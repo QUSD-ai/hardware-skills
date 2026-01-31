@@ -1,0 +1,12 @@
+{
+  "name": "@qusd/hardware-skills",
+  "version": "0.1.0",
+  "description": "Hardware skills for AI agents: M5Stick, Waveshare UGV robots, sensors",
+  "type": "module",
+  "exports": {
+    "./m5stick": "./m5stick/index.ts",
+    "./waveshare": "./waveshare-ugv/index.ts"
+  },
+  "keywords": ["m5stick", "waveshare", "ugv", "robotics", "nanda", "a2a", "iot"],
+  "license": "MIT"
+}
